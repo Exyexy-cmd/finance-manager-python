@@ -1,5 +1,9 @@
 # finance-manager-python💸
 
+![Python](https://img.shields.io/badge/Python-3.12-blue)
+![Status](https://img.shields.io/badge/status-finished-green)
+![License](https://img.shields.io/badge/license-MIT-purple)
+
 Sistema de controle financeiro em Python desenvolvido para terminal.
 
 O projeto permite cadastrar gastos e receitas, calcular saldo financeiro, filtrar categorias e salvar os dados automaticamente em arquivos JSON.
