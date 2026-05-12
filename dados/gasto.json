@@ -1,0 +1,9 @@
+{
+    "Cadastro_01": {
+        "tipo": "Comida",
+        "valor": 10.91,
+        "categoria": "Almentacao",
+        "descricao": "Lanche",
+        "data": "12/05/2026"
+    }
+}
