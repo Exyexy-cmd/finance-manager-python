@@ -43,7 +43,7 @@ O projeto permite cadastrar gastos e receitas, calcular saldo financeiro, filtra
 ## 📁 Estrutura do projeto
 
 ```txt
-# finance-manager-python/
+finance-manager-python/
 │
 ├── main.py
 ├── cadastro.py
